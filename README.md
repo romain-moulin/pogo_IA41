@@ -34,14 +34,3 @@ Le programme intègre l'ensemble des règles de déplacement sur piles, une inte
   * Mélange aléatoire des coups à score équivalent pour varier les parties.
 * **Détection des parties nulles** : Arrêt automatique en cas de triple répétition d'une même position.
 * **Interface console ergonomique** : Affichage des piles jouables à chaque tour, liste des coups légaux à la demande (`aide.`) et sortie propre (`q.`).
-
----
-
-## Installation et lancement
-
-### Prérequis
-* **SWI-Prolog** installé sur la machine ([swi-prolog.org](https://www.swi-prolog.org/)).
-
-### Exécution depuis un terminal
-```bash
-swipl ia41_pogo.pl
